@@ -6,3 +6,6 @@ Please find it [here](https://github.com/Samsung/TizenRT/blob/master/docs/Portin
 > [Application](https://github.com/Samsung/TizenRT/blob/master/apps/README.md)  
 > [How to add TASH commands](https://github.com/Samsung/TizenRT/blob/master/docs/HowToAddTASHCMD.md)  
 > [How to use ROMFS](https://github.com/Samsung/TizenRT/blob/master/docs/HowToUseROMFS.md)
+
+## API Reference
+Please find it [here](https://github.com/Samsung/TizenRT/blob/master/docs/API_Reference/README.md).
