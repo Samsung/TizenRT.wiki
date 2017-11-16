@@ -11,5 +11,5 @@ Please find it [here](https://github.com/Samsung/TizenRT/blob/master/docs/Portin
 Please find it [here](https://github.com/Samsung/TizenRT/blob/master/docs/API_Reference/README.md).
 
 ## Release Note
-> [v1.1](https://github.com/Samsung/TizenRT/releases/tag/1.1_Public_Release)
-> [v1.0](https://github.com/Samsung/TizenRT/releases/tag/1.0_Public_Release)
+> [v1.1](https://github.com/Samsung/TizenRT/releases/tag/1.1_Public_Release)  
+> [v1.0](https://github.com/Samsung/TizenRT/releases/tag/1.0_Public_M1)
