@@ -12,6 +12,11 @@ Please find it [here](https://github.com/Samsung/TizenRT/blob/master/docs/Portin
 ## API Reference
 Please find it [here](https://github.com/Samsung/TizenRT/blob/master/docs/API_Reference/README.md).
 
+## Coding rule
+Basically we follow Tizen Coding rule except R04.  
+Here is a [link](https://wiki.tizen.org/Native_Platform_Coding_Idiom_and_Style_Guide#C_Coding_Style).  
+We recommand using braces even if it has single statement.
+
 ## Release Note
 > [v1.1](https://github.com/Samsung/TizenRT/releases/tag/1.1_Public_Release)  
 > [v1.0](https://github.com/Samsung/TizenRT/releases/tag/1.0_Public_M1)
