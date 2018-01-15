@@ -25,7 +25,7 @@ M means Mandatory, R means Recommendation.
 3. Please keep short title length to beautiful on ```git commit --oneline```.
 4. Please fill commit description what you do in detail.
 5. Don't merge different kinds of changes like formater and code logic change.
-6. To modify your commit which is in pull request, amend original one.
+6. To modify your commit which is in pull request, amend original one.  
    Don't make a new commit to do it.
 
 ## Release Notes
