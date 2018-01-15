@@ -22,10 +22,13 @@ M means Mandatory, R means Recommendation.
 ## Commit rules
 1. Don't use past tense on commit title.
 2. Please fill where and what you modify on commit title.
-3. Please keep short title length to beautiful on ```git commit --oneline```.
-4. Please fill commit description what you do in detail.
-5. Don't merge different kinds of changes like formater and code logic change.
-6. To modify your commit which is in pull request, amend original one.  
+3. Please keep short title length.  
+   It makes ```git commit --oneline``` beautiful (easy to see).
+4. Please add an empty line at second line of commit message to distingush title and description.
+   This is good to ```oneline``` command as well.
+5. Please fill commit description what you do in detail.
+6. Don't mix different kinds of changes like formater and code logic change.
+7. To modify your commit which is in pull request, amend original one.  
    Don't make a new commit to do it.
 
 ## Release Notes
