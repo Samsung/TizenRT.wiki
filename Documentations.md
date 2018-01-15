@@ -30,6 +30,10 @@ M means Mandatory, R means Recommendation.
 6. Don't mix different kinds of changes like formater and code logic change.
 7. To modify your commit which is in pull request, amend original one.  
    Don't make a new commit to do it.
+8. After making pull request, Don't update yours using ```git pull``.
+   Please use ```git rebase``` instead of ```pull```.
+   ```pull``` makes unnecessary commit like ```Merge branch 'master' into ```.
+   That redundant commit is not helpful to developer and maintainer.
 
 ## Release Notes
 > [v1.1](https://github.com/Samsung/TizenRT/releases/tag/1.1_Public_Release)  
