@@ -13,12 +13,21 @@ Please find it [here](https://github.com/Samsung/TizenRT/blob/master/docs/Portin
 ## API Reference
 Please find it [here](https://github.com/Samsung/TizenRT/blob/master/docs/API_Reference/README.md).
 
-## Coding rule
+## Coding rules
 Basically we follow Tizen Coding rule except R04.  
 We recommend using braces even if it has single statement.  
 Here is a [link](https://wiki.tizen.org/Native_Platform_Coding_Idiom_and_Style_Guide#C_Coding_Style).  
 M means Mandatory, R means Recommendation.
 
-## Release Note
+## Commit rules
+1. Don't use past tense on commit title.
+2. Please fill where and what you modify on commit title.
+3. Please keep short title length to beautiful on ```git commit --oneline```.
+4. Please fill commit description what you do in detail.
+5. Don't merge different kinds of changes like formater and code logic change.
+6. To modify your commit which is in pull request, amend original one.
+   Don't make a new commit to do it.
+
+## Release Notes
 > [v1.1](https://github.com/Samsung/TizenRT/releases/tag/1.1_Public_Release)  
 > [v1.0](https://github.com/Samsung/TizenRT/releases/tag/1.0_Public_M1)
