@@ -24,7 +24,7 @@ M means Mandatory, R means Recommendation.
 2. Please fill where and what you modify on commit title.
 3. Please keep short title length.  
    It makes ```git commit --oneline``` beautiful (easy to see).
-4. Please add an empty line at second line of commit message to distingush title and description.
+4. Please add an empty line at second line of commit message to distinguish title and description.
    This is good to ```oneline``` command as well.
 5. Please fill commit description what you do in detail.
 6. Don't mix different kinds of changes like formater and code logic change.
