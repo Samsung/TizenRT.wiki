@@ -30,8 +30,6 @@ M means Mandatory, R means Recommendation.
 6. Don't mix different kinds of changes like formater and code logic change.
 7. To modify your commit which is in pull request, amend original one.  
    Don't make a new commit to do it.
-8. An exception of 7th is getting opensource and modifying.  
-   One commit can be getting it and another commit can be modifying it.
 
 ## Release Notes
 > [v1.1](https://github.com/Samsung/TizenRT/releases/tag/1.1_Public_Release)  
