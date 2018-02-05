@@ -1,2 +1,1 @@
-The following figure illustrates the Tizen RT development, with green-colored boxes and gray-colored boxes released in 2017 and 2018, respectively. Tizen RT is first commercialized in the low-end home appliances in the first or second quarter of 2017.
-![Structure](https://github.com/Samsung/TizenRT/blob/master/docs/media/TizenRT_Structure.PNG)
+To be updated soon.
