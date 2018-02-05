@@ -1,1 +1,1 @@
-![](https://github.com/Samsung/TizenRT/blob/master/docs/media/TizenRT_Introduction.png)
+![](https://github.com/Samsung/TizenRT/blob/master/docs/media/TizenRT_Structure.png)
