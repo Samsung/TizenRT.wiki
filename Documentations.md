@@ -8,7 +8,7 @@ Please find it [here](https://github.com/Samsung/TizenRT/blob/master/docs/Portin
 > [How to use IoTivity](https://github.com/Samsung/TizenRT/blob/master/docs/HowToUseIotivity.md)  
 > [How to add TASH commands](https://github.com/Samsung/TizenRT/blob/master/docs/HowToAddTASHCMD.md)  
 > [How to use ROMFS](https://github.com/Samsung/TizenRT/blob/master/docs/HowToUseROMFS.md)  
-> [How to use RAMDUMP](https://github.com/Samsung/TizenRT/blob/master/docs/HowToUseRamdump.md)
+> [How to use RAMDUMP](https://github.com/Samsung/TizenRT/blob/master/tools/ramdump/HowToUseRamdump.md)
 
 ## API Reference
 Please find it [here](https://github.com/Samsung/TizenRT/blob/master/docs/API_Reference/README.md).
