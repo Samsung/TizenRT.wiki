@@ -1,3 +1,8 @@
+## Environment Set-up
+There are two parts of environment set-up. One is a TizenRT platform-specific part, another is a board-specific part.  
+See [Quick Start](https://github.com/Samsung/TizenRT#quick-start) and [Installation of Kconfig-frontend](https://github.com/Samsung/TizenRT/blob/master/docs/HowtoInstallKconfigFrontend.md) first.  
+And then, find board-specific environment set-up from [Supported Board & Emulator](https://github.com/Samsung/TizenRT#supported-board--emulator).
+
 ## Porting Guide
 Please find it [here](https://github.com/Samsung/TizenRT/blob/master/docs/Porting_Guide.md).
 
