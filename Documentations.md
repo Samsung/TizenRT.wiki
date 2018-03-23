@@ -24,7 +24,7 @@ Please find it [here](https://github.com/Samsung/TizenRT/blob/master/docs/Portin
 > [Shell commands list](https://github.com/Samsung/TizenRT/blob/master/apps/system/utils/README.md)  
 > [How to use ROMFS](https://github.com/Samsung/TizenRT/blob/master/docs/HowToUseROMFS.md)  
 > [How to use RAMDUMP](https://github.com/Samsung/TizenRT/blob/master/tools/ramdump/HowToUseRamdump.md)  
-> [TroubleShooting](https://github.com/Samsung/TizenRT/blob/master/docs/TroubleShooting.md)
+> [TroubleShooting](https://github.com/Samsung/TizenRT/blob/master/docs/TroubleShooting.md)  
 > [How to use Tinyalsa](https://github.com/Samsung/TizenRT/blob/master/docs/HowToUseTinyAlsa.md)  
 
 ## API Reference
