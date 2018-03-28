@@ -1,5 +1,4 @@
 ## Contents
-> [Environment Set-up](#environment-set-up)  
 > [Porting Guide](#porting-guide)  
 > [User Guide](#user-guide)  
 > [API Reference](#api-reference)  
@@ -7,25 +6,38 @@
 > [Commit rules](#commit-rules)  
 > [Release Notes](#release-notes)
 
-## Environment Set-up
-There are two parts of environment set-up. One is a TizenRT platform-specific part, another is a board-specific part.  
-See [Quick Start](https://github.com/Samsung/TizenRT#quick-start) and [Installation of Kconfig-frontend](https://github.com/Samsung/TizenRT/blob/master/docs/HowtoInstallKconfigFrontend.md) first.  
-And then, find board-specific environment set-up from [Supported Board & Emulator](https://github.com/Samsung/TizenRT#supported-board--emulator).
-
 ## Porting Guide
 Please find it [here](https://github.com/Samsung/TizenRT/blob/master/docs/Porting_Guide.md).
 
 ## User Guide
+#### Installation
 > [Getting Started](https://github.com/Samsung/TizenRT/blob/master/README.md)  
-> [Application](https://github.com/Samsung/TizenRT/blob/master/apps/README.md)  
-> [How to develop things using SmartThings Things SDK](https://github.com/Samsung/TizenRT/blob/master/docs/HowToDevelopThingsUsingSmartThingsThingsSDK.md)  
-> [How to use IoTivity](https://github.com/Samsung/TizenRT/blob/master/docs/HowToUseIotivity.md)  
+> [How to install Kconfig-frontend](https://github.com/Samsung/TizenRT/blob/master/docs/HowtoInstallKconfigFrontend.md)  
+> [Board-Specific tools like programming](https://github.com/Samsung/TizenRT#supported-board--emulator)
+
+#### Application
+> [Application overall](https://github.com/Samsung/TizenRT/blob/master/apps/README.md)  
+> [How to add new application](https://github.com/Samsung/TizenRT/blob/master/apps/HowtoAddNewApp.md)  
 > [How to add TASH commands](https://github.com/Samsung/TizenRT/blob/master/docs/HowToAddTASHCMD.md)  
 > [Shell commands list](https://github.com/Samsung/TizenRT/blob/master/apps/system/utils/README.md)  
-> [How to use ROMFS](https://github.com/Samsung/TizenRT/blob/master/docs/HowToUseROMFS.md)  
-> [How to use RAMDUMP](https://github.com/Samsung/TizenRT/blob/master/tools/ramdump/HowToUseRamdump.md)  
-> [TroubleShooting](https://github.com/Samsung/TizenRT/blob/master/docs/TroubleShooting.md)  
+
+#### SmartThings & OCF (Cloud Connection)
+> [How to develop things using SmartThings Things SDK](https://github.com/Samsung/TizenRT/blob/master/docs/HowToDevelopThingsUsingSmartThingsThingsSDK.md)  
+> [How to use IoTivity](https://github.com/Samsung/TizenRT/blob/master/docs/HowToUseIotivity.md)  
+
+#### Audio
 > [How to use Tinyalsa](https://github.com/Samsung/TizenRT/blob/master/docs/HowToUseTinyAlsa.md)  
+
+#### FileSystem
+> [How to use ROMFS](https://github.com/Samsung/TizenRT/blob/master/docs/HowToUseROMFS.md)  
+
+#### Debug methods
+> [Shell commands list](https://github.com/Samsung/TizenRT/blob/master/apps/system/utils/README.md)  
+> [How to use RAMDUMP](https://github.com/Samsung/TizenRT/blob/master/tools/ramdump/HowToUseRamdump.md)  
+> [Logging System - will update soon]  
+> [Ttrace](https://github.com/Samsung/TizenRT/blob/master/tools/ttrace_parser/README.txt)  
+
+### [TroubleShooting](https://github.com/Samsung/TizenRT/blob/master/docs/TroubleShooting.md)  
 
 ## API Reference
 Please find it [here](https://github.com/Samsung/TizenRT/blob/master/docs/API_Reference/README.md).
