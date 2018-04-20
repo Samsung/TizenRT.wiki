@@ -22,7 +22,7 @@ Please find it [here](https://github.com/Samsung/TizenRT/blob/master/docs/Portin
 > [Shell commands list](https://github.com/Samsung/TizenRT/blob/master/apps/system/utils/README.md)  
 
 #### SmartThings & OCF (Cloud Connection)
-> [How to develop things using ST Things SDK](https://github.com/Samsung/TizenRT/blob/master/docs/HowToDevelopThingsUsingSTThings.md)  
+> [How to develop things using ST Things](https://github.com/Samsung/TizenRT/blob/master/docs/HowToDevelopThingsUsingSTThings.md)  
 > [How to use IoTivity](https://github.com/Samsung/TizenRT/blob/master/docs/HowToUseIotivity.md)  
 
 #### Audio
