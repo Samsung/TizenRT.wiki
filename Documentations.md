@@ -48,11 +48,9 @@ We recommend using braces even if it has single statement.
 Here is a [link](https://wiki.tizen.org/Native_Platform_Coding_Idiom_and_Style_Guide#C_Coding_Style).  
 M means Mandatory, R means Recommendation.
 
-#### Script to apply our C coding rule
-There is the **formatter.sh** to apply our C coding rule at *os/tools* folder.  
-```./formatter.sh --help``` helps how to use it.  
-Be aware that is not perfectly working on our coding rule.  
-For example, it makes a space between type casting and varibale which is a violation of coding rule.
+#### Script to apply our C and C++ coding rule
+There are two **formatter.sh** to apply our coding rule at *tools* folder.  
+Please find it [here](https://github.com/Samsung/TizenRT/blob/master/tools/HowToUseFormatter.md).
 
 ## Commit rules
 1. Don't use past tense on commit title.
