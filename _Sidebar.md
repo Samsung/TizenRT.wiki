@@ -18,4 +18,5 @@ About
 
 Rules
 - [Coding Rules](https://github.com/Samsung/TizenRT/wiki/Documentations#coding-rules)  
+  - [Formatter](https://github.com/Samsung/TizenRT/wiki/Documentations#script-to-apply-our-c-and-c-coding-rule)  
 - [Commit Rules](https://github.com/Samsung/TizenRT/wiki/Documentations#commit-rules)  
