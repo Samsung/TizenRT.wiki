@@ -21,9 +21,13 @@ Please find it [here](https://github.com/Samsung/TizenRT/blob/master/docs/Portin
 > [How to add TASH commands](https://github.com/Samsung/TizenRT/blob/master/docs/HowToAddTASHCMD.md)  
 > [Shell commands list](https://github.com/Samsung/TizenRT/blob/master/apps/system/utils/README.md)  
 
-#### SmartThings & OCF (Cloud Connection)
+#### SmartThings (Cloud Connection)
 > [How to develop things using ST Things](https://github.com/Samsung/TizenRT/blob/master/docs/HowToDevelopThingsUsingSTThings.md)  
-> [How to use IoTivity](https://github.com/Samsung/TizenRT/blob/master/docs/HowToUseIotivity.md)  
+
+#### Protocols
+> [How to use IoTivity (OCF)](https://github.com/Samsung/TizenRT/blob/master/docs/HowToUseIotivity.md)  
+> [gRPC](https://github.com/Samsung/TizenRT/blob/master/external/grpc/README.md)  
+> [Protobuf](https://github.com/Samsung/TizenRT/blob/master/external/protobuf/README.md)  
 
 #### Audio
 > [How to use Tinyalsa](https://github.com/Samsung/TizenRT/blob/master/docs/HowToUseTinyAlsa.md)  
