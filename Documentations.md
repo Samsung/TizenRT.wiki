@@ -58,7 +58,8 @@ Please find it [here](https://github.com/Samsung/TizenRT/blob/master/tools/HowTo
 
 ## Commit rules
 1. Don't use past tense on commit title.
-2. Please fill where and what you modify on commit title.
+2. Please fill where (folder location) and what you modify on commit title.  
+   For example, ```arch/s5j: add i2s peripheral to support audio``` or ```add i2s peripheral to support audio in arch/s5j```.
 3. Please keep short title length.  
    It makes ```git commit --oneline``` beautiful (easy to see).
 4. Please add an empty line at second line of commit message to distinguish title and description.
