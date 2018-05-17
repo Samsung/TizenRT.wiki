@@ -57,17 +57,41 @@ There are two **formatter.sh** to apply our coding rule at *tools* folder.
 Please find it [here](https://github.com/Samsung/TizenRT/blob/master/tools/HowToUseFormatter.md).
 
 ## Commit rules
-1. Don't use past tense on commit title.
+1. Don't use past tense on commit title.  
+   ```
+   arch/s5j: added i2s peripheral to support audio (X)
+   arch/s5j: add i2s peripheral to support audio (O)
+   ```
 2. Please fill where (folder location) and what you modify on commit title.  
-   For example, ```arch/s5j: add i2s peripheral to support audio``` or ```add i2s peripheral to support audio in arch/s5j```.
+   If your changes includes several different folders, please specify with commas.
+   But if it includes different changes or it can be splitted by another topic, split them as different commits. 
+   ```
+   arch/s5j: add i2s peripheral to support audio (O)
+   add i2s peripheral to support audio in arch/s5j (O)
+   arch, build: change blah blah (O)
+   add i2s peripheral to support audio (X)
+   ```
 3. Please keep short title length.  
    It makes ```git commit --oneline``` beautiful (easy to see).
+   ```
+   framework/st_things : Remove the logic that managed the device with… (X)
+   framework/st_things : Remove the device management which uses hash (O)
+   ```
 4. Please add an empty line at second line of commit message to distinguish title and description.
    This is good to ```oneline``` command as well.
+   ```
+   arch/s5j: add i2s peripheral to support audio
+   
+   Description starts here. 2nd line is empty.
+   ```
 5. Please fill commit description what you do in detail.
 6. Don't mix different kinds of changes like formater and code logic change.
 7. To modify your commit which is in pull request, amend original one.  
    Don't make a new commit to do it.
+   ```
+   arch/s5j: add i2s peripheral to support audio <- 1st commit
+   arch/s5j: fix i2s <- 2nd commit (X)
+   ```
 8. After making pull request, Don't update yours using ```git pull```.  
    Please use ```git rebase``` instead of ```pull```.  
    ```pull``` makes unnecessary commit like ```Merge branch 'master' into ```.  
