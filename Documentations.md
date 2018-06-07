@@ -72,7 +72,7 @@ Please find it [here](https://github.com/Samsung/TizenRT/blob/master/tools/HowTo
    add i2s peripheral to support audio (X)
    ```
 3. Please keep short title length.  
-   It makes ```git commit --oneline``` beautiful (easy to see).
+   It makes ```git log --oneline``` beautiful (easy to see).
    ```
    framework/st_things : Remove the logic that managed the device with… (X)
    framework/st_things : Remove the device management which uses hash (O)
