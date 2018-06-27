@@ -32,6 +32,9 @@ Please find it [here](https://github.com/Samsung/TizenRT/blob/master/docs/Portin
 #### Audio
 > [How to use Tinyalsa](https://github.com/Samsung/TizenRT/blob/master/docs/HowToUseTinyAlsa.md)  
 
+#### Task Manager
+> [How to use Task Manager](https://github.com/Samsung/TizenRT/blob/master/framework/src/task_manager/README.md)
+
 #### FileSystem
 > [How to use ROMFS](https://github.com/Samsung/TizenRT/blob/master/docs/HowToUseROMFS.md)  
 
