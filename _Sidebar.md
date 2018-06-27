@@ -12,6 +12,7 @@ About
 - [SmartThings (Cloud Connection)](https://github.com/Samsung/TizenRT/wiki/Documentations#smartthings-cloud-connection)  
 - [Protocols](https://github.com/Samsung/TizenRT/wiki/Documentations#protocols)
 - [Audio](https://github.com/Samsung/TizenRT/wiki/Documentations#audio)  
+- [Task Manager](https://github.com/Samsung/TizenRT/wiki/Documentations#task-manager)  
 - [File System](https://github.com/Samsung/TizenRT/wiki/Documentations#filesystem)  
 - [Debug Methods](https://github.com/Samsung/TizenRT/wiki/Documentations#debug-methods)  
 
