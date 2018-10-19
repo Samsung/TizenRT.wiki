@@ -9,6 +9,11 @@
 ## Porting Guide
 Please find it [here](https://github.com/Samsung/TizenRT/blob/master/docs/Porting_Guide.md).
 
+To provide new chipset and board, except source codes, few items are necessary.  
+> **Programming (flash) tool** (Mandatory)  
+> **GDB support** (Mandatory)  
+> SDK (Optional)  
+
 ## User Guide
 #### Installation
 > [Getting Started](https://github.com/Samsung/TizenRT/blob/master/README.md)  
