@@ -50,14 +50,18 @@ Please find it [here](https://github.com/Samsung/TizenRT/blob/master/docs/Portin
 Please find it [here](https://github.com/Samsung/TizenRT/blob/master/docs/API_Reference/README.md).
 
 ## Coding rules
-Basically we follow Tizen Coding rule except R04.  
+Basically we follow Tizen Coding rules except R04.  
 We recommend using braces even if it has single statement.  
 Here is a [link](https://wiki.tizen.org/Native_Platform_Coding_Idiom_and_Style_Guide#C_Coding_Style).  
 M means Mandatory, R means Recommendation.
 
-#### Script to apply our C and C++ coding rule
-There are two **formatter.sh** to apply our coding rule at *tools* folder.  
-Please find it [here](https://github.com/Samsung/TizenRT/blob/master/tools/HowToUseFormatter.md).
+### Script to apply our C and C++ coding rule
+There are two **formatter.sh** to apply our coding rules at *tools* folder.  
+Please find them [here](https://github.com/Samsung/TizenRT/blob/master/tools/HowToUseFormatter.md).
+
+### Branch for handling typographical errors & coding rule violations
+Please use **typo_codingrule** branch to fix typographical errors and to fix coding rule violations.  
+Commits of that branch will be squashed and be merged into master periodically.
 
 ## Commit rules
 1. Don't use past tense on commit title.  
