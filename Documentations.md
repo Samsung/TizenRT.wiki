@@ -49,7 +49,7 @@ Please find it [here](https://github.com/Samsung/TizenRT/blob/master/docs/Portin
 ## API Reference
 Please find it [here](https://github.com/Samsung/TizenRT/blob/master/docs/API_Reference/README.md).
 
-## Configuration Details
+## Configuration Description
 Please find [Configurations Description]( http://htmlpreview.github.com/?https://github.com/Samsung/TizenRT/blob/master/docs/TinyAra_Config_Variables.html).
 
 ## Coding rules
