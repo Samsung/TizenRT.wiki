@@ -4,6 +4,9 @@ About
 - [Release Notes](https://github.com/Samsung/TizenRT/wiki/Documentations#release-notes)  
 - [Block Diagram](https://github.com/Samsung/TizenRT/wiki/Structure-(Block-Diagram))  
 - [API Reference](https://github.com/Samsung/TizenRT/wiki/Documentations#api-reference)  
+- [Configurations Description](https://github.com/Samsung/TizenRT/wiki/Documentations#configuration-description)
+
+[Porting Guide](https://github.com/Samsung/TizenRT/wiki/Documentations#porting-guide)
 
 [User Guide](https://github.com/Samsung/TizenRT/wiki/Documentations#user-guide)
 - [Installation](https://github.com/Samsung/TizenRT/wiki/Documentations#installation)  
@@ -15,8 +18,6 @@ About
 - [Task Manager](https://github.com/Samsung/TizenRT/wiki/Documentations#task-manager)  
 - [File System](https://github.com/Samsung/TizenRT/wiki/Documentations#filesystem)  
 - [Debug Methods](https://github.com/Samsung/TizenRT/wiki/Documentations#debug-methods)  
-
-[Porting Guide](https://github.com/Samsung/TizenRT/wiki/Documentations#porting-guide)
 
 Rules
 - [Coding Rules](https://github.com/Samsung/TizenRT/wiki/Documentations#coding-rules)  
