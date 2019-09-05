@@ -37,6 +37,7 @@ Please find it [here](https://github.com/Samsung/TizenRT/blob/master/docs/Portin
 
 #### FileSystem
 > [How to use ROMFS](https://github.com/Samsung/TizenRT/blob/master/docs/HowToUseROMFS.md)  
+> [How to use SmartFS](https://github.com/Samsung/TizenRT/blob/master/docs/HowToUseSmartFS.md)  
 
 #### Debug methods
 > [Shell commands list](https://github.com/Samsung/TizenRT/blob/master/apps/system/utils/README.md)  
