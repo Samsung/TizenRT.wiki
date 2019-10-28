@@ -20,6 +20,7 @@ Please find it [here](https://github.com/Samsung/TizenRT/blob/master/docs/Portin
 - [How to add new application](https://github.com/Samsung/TizenRT/blob/master/apps/HowtoAddNewApp.md)  
 - [How to add TASH commands](https://github.com/Samsung/TizenRT/blob/master/docs/HowToAddTASHCMD.md)  
 - [Shell commands list](https://github.com/Samsung/TizenRT/blob/master/apps/system/utils/README.md)  
+- [How to use the timers](https://github.com/Samsung/TizenRT/blob/master/docs/HowToUseTimer.md)
 
 #### SmartThings (Cloud Connection)
 - [How to develop things using ST Things](https://github.com/Samsung/TizenRT/blob/master/docs/HowToDevelopThingsUsingSTThings.md)  
