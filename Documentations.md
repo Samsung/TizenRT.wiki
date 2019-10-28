@@ -109,5 +109,6 @@ Commits of that branch will be squashed and be merged into master periodically.
    That redundant commit is not helpful to developer and maintainer.
 
 ## Release Notes
+- [v2.0](https://github.com/Samsung/TizenRT/releases/tag/2.0_Public_M2)  
 - [v1.1](https://github.com/Samsung/TizenRT/releases/tag/1.1_Public_Release)  
 - [v1.0](https://github.com/Samsung/TizenRT/releases/tag/1.0_Public_M1)
