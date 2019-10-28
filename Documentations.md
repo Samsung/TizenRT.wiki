@@ -1,49 +1,49 @@
 ## Contents
-> [Porting Guide](#porting-guide)  
-> [User Guide](#user-guide)  
-> [API Reference](#api-reference)  
-> [Coding rules](#coding-rules)  
-> [Commit rules](#commit-rules)  
-> [Release Notes](#release-notes)
+- [Porting Guide](#porting-guide)  
+- [User Guide](#user-guide)  
+- [API Reference](#api-reference)  
+- [Coding rules](#coding-rules)  
+- [Commit rules](#commit-rules)  
+- [Release Notes](#release-notes)
 
 ## Porting Guide
 Please find it [here](https://github.com/Samsung/TizenRT/blob/master/docs/Porting_Guide.md).
 
 ## User Guide
 #### Installation
-> [Getting Started](https://github.com/Samsung/TizenRT/blob/master/README.md)  
-> [How to install Kconfig-frontend](https://github.com/Samsung/TizenRT/blob/master/docs/HowtoInstallKconfigFrontend.md)  
-> [Board-Specific tools like programming](https://github.com/Samsung/TizenRT#supported-board--emulator)
+- [Getting Started](https://github.com/Samsung/TizenRT/blob/master/README.md)  
+- [How to install Kconfig-frontend](https://github.com/Samsung/TizenRT/blob/master/docs/HowtoInstallKconfigFrontend.md)  
+- [Board-Specific tools like programming](https://github.com/Samsung/TizenRT#supported-board--emulator)
 
 #### Application
-> [Application overall](https://github.com/Samsung/TizenRT/blob/master/apps/README.md)  
-> [How to add new application](https://github.com/Samsung/TizenRT/blob/master/apps/HowtoAddNewApp.md)  
-> [How to add TASH commands](https://github.com/Samsung/TizenRT/blob/master/docs/HowToAddTASHCMD.md)  
-> [Shell commands list](https://github.com/Samsung/TizenRT/blob/master/apps/system/utils/README.md)  
+- [Application overall](https://github.com/Samsung/TizenRT/blob/master/apps/README.md)  
+- [How to add new application](https://github.com/Samsung/TizenRT/blob/master/apps/HowtoAddNewApp.md)  
+- [How to add TASH commands](https://github.com/Samsung/TizenRT/blob/master/docs/HowToAddTASHCMD.md)  
+- [Shell commands list](https://github.com/Samsung/TizenRT/blob/master/apps/system/utils/README.md)  
 
 #### SmartThings (Cloud Connection)
-> [How to develop things using ST Things](https://github.com/Samsung/TizenRT/blob/master/docs/HowToDevelopThingsUsingSTThings.md)  
+- [How to develop things using ST Things](https://github.com/Samsung/TizenRT/blob/master/docs/HowToDevelopThingsUsingSTThings.md)  
 
 #### Protocols
-> [How to use IoTivity (OCF)](https://github.com/Samsung/TizenRT/blob/master/docs/HowToUseIotivity.md)  
-> [gRPC](https://github.com/Samsung/TizenRT/blob/master/external/grpc/README.md)  
-> [Protobuf](https://github.com/Samsung/TizenRT/blob/master/external/protobuf/README.md)  
+- [How to use IoTivity (OCF)](https://github.com/Samsung/TizenRT/blob/master/docs/HowToUseIotivity.md)  
+- [gRPC](https://github.com/Samsung/TizenRT/blob/master/external/grpc/README.md)  
+- [Protobuf](https://github.com/Samsung/TizenRT/blob/master/external/protobuf/README.md)  
 
 #### Audio
-> [How to use Tinyalsa](https://github.com/Samsung/TizenRT/blob/master/docs/HowToUseTinyAlsa.md)  
+- [How to use Tinyalsa](https://github.com/Samsung/TizenRT/blob/master/docs/HowToUseTinyAlsa.md)  
 
 #### Task Manager
-> [How to use Task Manager](https://github.com/Samsung/TizenRT/blob/master/framework/src/task_manager/README.md)
+- [How to use Task Manager](https://github.com/Samsung/TizenRT/blob/master/framework/src/task_manager/README.md)
 
 #### FileSystem
-> [How to use ROMFS](https://github.com/Samsung/TizenRT/blob/master/docs/HowToUseROMFS.md)  
-> [How to use SmartFS](https://github.com/Samsung/TizenRT/blob/master/docs/HowToUseSmartFS.md)  
+- [How to use ROMFS](https://github.com/Samsung/TizenRT/blob/master/docs/HowToUseROMFS.md)  
+- [How to use SmartFS](https://github.com/Samsung/TizenRT/blob/master/docs/HowToUseSmartFS.md)  
 
 #### Debug methods
-> [Shell commands list](https://github.com/Samsung/TizenRT/blob/master/apps/system/utils/README.md)  
-> [How to use RAMDUMP](https://github.com/Samsung/TizenRT/blob/master/tools/ramdump/HowToUseRamdump.md)  
-> [Logging System](https://github.com/Samsung/TizenRT/blob/master/docs/HowToUseLoggingSystem.md)  
-> [Ttrace](https://github.com/Samsung/TizenRT/blob/master/tools/ttrace_parser/README.txt)  
+- [Shell commands list](https://github.com/Samsung/TizenRT/blob/master/apps/system/utils/README.md)  
+- [How to use RAMDUMP](https://github.com/Samsung/TizenRT/blob/master/tools/ramdump/HowToUseRamdump.md)  
+- [Logging System](https://github.com/Samsung/TizenRT/blob/master/docs/HowToUseLoggingSystem.md)  
+- [Ttrace](https://github.com/Samsung/TizenRT/blob/master/tools/ttrace_parser/README.txt)  
 
 ### [TroubleShooting](https://github.com/Samsung/TizenRT/blob/master/docs/TroubleShooting.md)  
 
@@ -109,5 +109,5 @@ Commits of that branch will be squashed and be merged into master periodically.
    That redundant commit is not helpful to developer and maintainer.
 
 ## Release Notes
-> [v1.1](https://github.com/Samsung/TizenRT/releases/tag/1.1_Public_Release)  
-> [v1.0](https://github.com/Samsung/TizenRT/releases/tag/1.0_Public_M1)
+- [v1.1](https://github.com/Samsung/TizenRT/releases/tag/1.1_Public_Release)  
+- [v1.0](https://github.com/Samsung/TizenRT/releases/tag/1.0_Public_M1)
