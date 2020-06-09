@@ -12,7 +12,6 @@ Please find it [here](https://github.com/Samsung/TizenRT/blob/master/docs/Portin
 ## User Guide
 #### Installation
 - [Getting Started](https://github.com/Samsung/TizenRT/blob/master/README.md)  
-- [How to install Kconfig-frontend](https://github.com/Samsung/TizenRT/blob/master/docs/HowtoInstallKconfigFrontend.md)  
 - [Board-Specific tools like programming](https://github.com/Samsung/TizenRT#supported-board--emulator)
 
 #### Application
