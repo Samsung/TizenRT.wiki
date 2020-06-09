@@ -52,8 +52,7 @@ Please find it [here](https://github.com/Samsung/TizenRT/blob/master/docs/Portin
 ## API Reference
 Please find it [here](https://github.com/Samsung/TizenRT/blob/master/docs/API_Reference/README.md).  
 > **NOTE**  
-> On Protected build, it has limitation of using above because separation of kernel and user binaries prevents  
-> calling some kernel functions which manage kernel internal operation.  
+> On Protected build, it has limitation of using above because of kernel / user separation.  
 > Please find the [API lists](https://github.com/Samsung/TizenRT/blob/master/docs/ProtectedBuildGuide.md#available-apis) with Protected build option.
 
 ## Configuration Description
