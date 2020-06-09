@@ -50,7 +50,11 @@ Please find it [here](https://github.com/Samsung/TizenRT/blob/master/docs/Portin
 ### [TroubleShooting](https://github.com/Samsung/TizenRT/blob/master/docs/TroubleShooting.md)  
 
 ## API Reference
-Please find it [here](https://github.com/Samsung/TizenRT/blob/master/docs/API_Reference/README.md).
+Please find it [here](https://github.com/Samsung/TizenRT/blob/master/docs/API_Reference/README.md).  
+> **NOTE**  
+> On Protected build, it has limitation of using above because separation of kernel and user binaries prevents  
+> calling some kernel functions which manage kernel internal operation.  
+> Please find the [API lists](https://github.com/Samsung/TizenRT/blob/master/docs/ProtectedBuildGuide.md#available-apis) with Protected build option.
 
 ## Configuration Description
 Please find [Configurations Description]( http://htmlpreview.github.com/?https://github.com/Samsung/TizenRT/blob/master/docs/TinyAra_Config_Variables.html).
