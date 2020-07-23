@@ -67,9 +67,8 @@ M means Mandatory, R means Recommendation.
 There are two **formatter.sh** to apply our coding rules at *tools* folder.  
 Please find them [here](https://github.com/Samsung/TizenRT/blob/master/tools/HowToUseFormatter.md).
 
-### Branch for handling typographical errors & coding rule violations
-Please use **typo_codingrule** branch to fix typographical errors and to fix coding rule violations.  
-Commits of that branch will be squashed and be merged into master periodically.
+> **NOTE**
+> We don't follow our coding rules for arch, board and external folders.
 
 ## Commit rules
 1. Don't use past tense on commit title.  
