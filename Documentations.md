@@ -63,7 +63,8 @@ We recommend using braces even if it has single statement.
 Here is a [link](https://wiki.tizen.org/Native_Platform_Coding_Idiom_and_Style_Guide#C_Coding_Style).  
 M means Mandatory, R means Recommendation.
 > **NOTE**
-> We don't follow our coding rules for arch, board and external folders.
+> TizenRT might not follow coding rules for arch, board and external folders which are related to vendor specific and external open source.
+
 
 ### Script to apply our C and C++ coding rule
 There are two **formatter.sh** to apply our coding rules at *tools* folder.  
