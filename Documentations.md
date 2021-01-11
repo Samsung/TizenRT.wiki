@@ -42,7 +42,7 @@ Please find it [here](https://github.com/Samsung/TizenRT/blob/master/docs/Portin
 
 #### Debug methods
 - [Shell commands list](https://github.com/Samsung/TizenRT/blob/master/apps/system/utils/README.md)  
-- [How to use RAMDUMP](https://github.com/Samsung/TizenRT/blob/master/tools/ramdump/HowToUseRamdump.md)  
+- [How to use DUMP Tool](https://github.com/Samsung/TizenRT/blob/master/tools/dump_tool/HowToUseDumpTool.md)  
 - [Logging System](https://github.com/Samsung/TizenRT/blob/master/docs/HowToUseLoggingSystem.md)  
 - [Ttrace](https://github.com/Samsung/TizenRT/blob/master/tools/ttrace_parser/README.txt)  
 
