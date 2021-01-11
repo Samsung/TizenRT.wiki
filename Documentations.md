@@ -12,7 +12,7 @@ Please find it [here](https://github.com/Samsung/TizenRT/blob/master/docs/Portin
 ## User Guide
 #### Installation
 - [Getting Started](https://github.com/Samsung/TizenRT/blob/master/README.md)  
-- [Board-Specific tools like programming](https://github.com/Samsung/TizenRT#supported-board--emulator)
+- [Board-specific tools](https://github.com/Samsung/TizenRT#supported-board--emulator)
 
 #### Application
 - [Application overall](https://github.com/Samsung/TizenRT/blob/master/apps/README.md)  
