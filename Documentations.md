@@ -61,7 +61,7 @@ Please find [Configurations Description]( http://htmlpreview.github.com/?https:/
 ## Coding rules
 Basically we follow Tizen Coding rules except R04.  
 We recommend using braces even if it has single statement.  
-Here is a [link](https://wiki.tizen.org/Native_Platform_Coding_Idiom_and_Style_Guide#C_Coding_Style).  
+Here is a [link](https://github.com/Samsung/TizenRT/blob/master/docs/CodingStyleGuide.md).  
 M means Mandatory, R means Recommendation.
 > **NOTE**
 > TizenRT might not follow coding rules for arch, board and external folders which are related to vendor specific and external open source.
